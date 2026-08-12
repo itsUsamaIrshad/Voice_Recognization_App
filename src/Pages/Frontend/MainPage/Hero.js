@@ -12,7 +12,8 @@ import { motion } from "framer-motion";
 import './SpeechRecognitionApp.css'
 
 const Hero = () => {
-  const { white, user } = useContext(AuthContext);
+  
+  const { white } = useContext(AuthContext);
   const [copied, setCopied] = useState(false);
   const [isListening, setIsListening] = useState(false);
   const [state, setState] = useState({ text: '' });

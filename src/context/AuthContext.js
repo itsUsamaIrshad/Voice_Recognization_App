@@ -3,6 +3,7 @@ import React, { createContext, useState } from "react";
 export const AuthContext = createContext();
 
 export default function AuthContextProvider(props) {
+  
   const [white, setWhite] = useState(
     parseInt(localStorage.getItem("selectedColor")) || null
   );

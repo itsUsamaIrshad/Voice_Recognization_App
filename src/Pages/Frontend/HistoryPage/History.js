@@ -67,13 +67,7 @@ export default function History() {
           <h1 className="history-title mb-0">
             Saved History
           </h1>
-          <div className="theme-toggle">
-            {white ? (
-              <BsFillSunFill onClick={lightMode} className="theme-icon" />
-            ) : (
-              <BsFillMoonFill onClick={darkMode} className="theme-icon" />
-            )}
-          </div>
+        
         </motion.div>
 
         {/* Content */}
